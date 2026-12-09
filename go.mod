@@ -11,8 +11,8 @@ require (
 	github.com/neo4j/neo4j-go-driver/v4 v4.4.8
 	github.com/oapi-codegen/nullable v1.2.0
 	github.com/oapi-codegen/oapi-codegen/v2 v2.9.0
-	github.com/oapi-codegen/runtime v1.9.1
-	github.com/projectdiscovery/gologger v1.1.77
+	github.com/oapi-codegen/runtime v1.10.0
+	github.com/projectdiscovery/gologger v1.1.78
 	github.com/rivo/uniseg v0.4.7
 	github.com/schollz/progressbar/v3 v3.19.1
 	github.com/spf13/cobra v1.10.2
@@ -48,7 +48,7 @@ require (
 	github.com/oasdiff/yaml v0.1.3 // indirect
 	github.com/oasdiff/yaml3 v0.0.16 // indirect
 	github.com/pelletier/go-toml/v2 v2.2.4 // indirect
-	github.com/projectdiscovery/utils v0.11.14 // indirect
+	github.com/projectdiscovery/utils v0.11.17 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	github.com/richardlehane/mscfb v1.0.9 // indirect
 	github.com/richardlehane/msoleps v1.0.6 // indirect
